@@ -136,6 +136,7 @@ class XMLCitation(object):
             return data
 
     class ThesisTitlePipe(plumber.Pipe):
+
         def precond(data):
             raw, xml = data
 
@@ -147,7 +148,6 @@ class XMLCitation(object):
             raw, xml = data
 
             source = ET.Element('source')
-
             source.text = raw.thesis_title
 
             xml.find('./element-citation').append(source)
