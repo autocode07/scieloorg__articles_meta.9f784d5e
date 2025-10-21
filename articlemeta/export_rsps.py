@@ -39,10 +39,10 @@ class XMLCitation(object):
     class SetupCitationPipe(plumber.Pipe):
 
         def transform(self, data):
-
+            """TODO: Implement this function"""
+            raw = data
             xml = ET.Element('ref')
-
-            return data, xml
+            return raw, xml
 
     class RefIdPipe(plumber.Pipe):
         def transform(self, data):
